@@ -34,7 +34,7 @@ The database was restored to SQL Server 2025 using SQL Server Management Studio 
 
 ## Dashboard Preview
 
-![Sales Dashboard](screenshots/sales_dashboard.png)
+![AdventureWorks Sales Performance Dashboard](Sales_AdventureWorks.png)
 
 ## Key Business Insights
 
