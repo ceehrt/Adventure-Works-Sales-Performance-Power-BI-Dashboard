@@ -38,10 +38,13 @@ The database was restored to SQL Server 2025 using SQL Server Management Studio 
 
 ## Key Business Insights
 
+The analysis covers online sales transactions from 2010 to 2014.
+
 - Total sales reached $29.36 million.
 - Gross profit reached $12.08 million, with an overall gross profit margin of 41.15%.
 - Bikes generated approximately 96.46% of total revenue.
 - Accessories achieved the highest gross profit margin of 62.60%.
+- Annual sales peaked in 2013, reaching $16.35 million.
 
 ## Business Recommendation
 
