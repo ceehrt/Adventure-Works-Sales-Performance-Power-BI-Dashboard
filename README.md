@@ -47,10 +47,6 @@ The database was restored to SQL Server 2025 using SQL Server Management Studio 
 
 Explore cross-selling accessories to bike customers to potentially improve overall profitability.
 
-## Data Source
-
-Microsoft AdventureWorksDW sample database.
-
 ## Skills Demonstrated
 
 SQL data retrieval and validation, relational data modeling, DAX calculations, interactive dashboard development, data visualization, and business analysis.
