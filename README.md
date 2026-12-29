@@ -1,2 +1,56 @@
-# Adventure-Works-Sales-Performance-Power-BI-Dashboard
-Sales and profitability analysis using Power BI, SQL Server and DAX
+# AdventureWorks Sales Performance Dashboard
+
+## Project Overview
+
+An interactive Power BI dashboard designed to analyze sales performance, product profitability, and revenue trends using the AdventureWorks data warehouse.
+
+## Data Source
+
+This project uses the Microsoft AdventureWorksDW2025 sample data warehouse, which contains sales transactions, product information, customer data, and other business-related data.
+
+- **Dataset:** AdventureWorksDW2025
+- **Source:** Microsoft SQL Server Samples
+- **File format:** SQL Server backup (.bak)
+- **Download:** [AdventureWorksDW2025.bak](https://github.com/Microsoft/sql-server-samples/releases/download/adventureworks/AdventureWorksDW2025.bak)
+
+The database was restored to SQL Server 2025 using SQL Server Management Studio (SSMS) and connected to Power BI Desktop for data modeling, analysis, and visualization.
+
+## Tools and Technologies
+
+- Microsoft Power BI Desktop
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- DAX
+- Data Modeling
+
+## Dashboard Features
+
+- Interactive year filtering
+- Revenue and cost analysis
+- Gross profit and gross profit margin
+- Sales performance by product category
+- Profit and cost breakdown by category
+- Annual sales trend analysis
+
+## Dashboard Preview
+
+![Sales Dashboard](screenshots/sales_dashboard.png)
+
+## Key Business Insights
+
+- Total sales reached $29.36 million.
+- Gross profit reached $12.08 million, with an overall gross profit margin of 41.15%.
+- Bikes generated approximately 96.46% of total revenue.
+- Accessories achieved the highest gross profit margin of 62.60%.
+
+## Business Recommendation
+
+Explore cross-selling accessories to bike customers to potentially improve overall profitability.
+
+## Data Source
+
+Microsoft AdventureWorksDW sample database.
+
+## Skills Demonstrated
+
+SQL data retrieval and validation, relational data modeling, DAX calculations, interactive dashboard development, data visualization, and business analysis.
