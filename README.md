@@ -18,8 +18,8 @@ The database was restored to SQL Server 2025 using SQL Server Management Studio 
 ## Tools and Technologies
 
 - Microsoft Power BI Desktop
-- Microsoft SQL Server
-- SQL Server Management Studio (SSMS)
+- Microsoft SQL Server 2025
+- SQL Server Management Studio 22.12.1 (SSMS)
 - DAX
 - Data Modeling
 
