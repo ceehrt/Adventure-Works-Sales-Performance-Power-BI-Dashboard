@@ -50,3 +50,10 @@ Explore cross-selling accessories to bike customers to potentially improve overa
 ## Skills Demonstrated
 
 SQL data retrieval and validation, relational data modeling, DAX calculations, interactive dashboard development, data visualization, and business analysis.
+
+## Data Modeling
+
+The data model connects fact and dimension tables
+to support interactive sales and profitability analysis.
+
+![Data Model](Modelling.png)
