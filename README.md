@@ -100,18 +100,6 @@ This page provides an overview of the AdventureWorks dataset, highlighting its d
 - All 18,484 customer records have linked purchase history.
 - The total number of units sold equals the number of sales order lines, indicating that each order line contains one unit.
 
-### Technical Implementation
-
-- Created a calculated table using DAX.
-- Used `UNION()` and `ROW()` to consolidate multiple metrics into a single table.
-- Applied `MIN()`, `MAX()`, `COUNTROWS()`, `DISTINCTCOUNT()`, and `SUM()` for data profiling.
-- Used `EXCEPT()` to identify customers without linked purchase history.
-- Implemented custom sorting and result formatting to improve readability.
-
-### Report Preview
-
-![Page 3 - Data Coverage](Data_Coverage.png)
-
 ## Data Modeling
 
 The relational data model connects fact and dimension tables to support interactive sales and product profitability analysis.
