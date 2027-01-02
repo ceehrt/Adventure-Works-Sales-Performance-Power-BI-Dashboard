@@ -76,6 +76,42 @@ The database was restored to SQL Server 2025 using SQL Server Management Studio 
 - Monitor product-level profitability alongside sales revenue and quantity sold.
 - Evaluate opportunities to diversify revenue across product categories.
 
+## Page 3 – Data Coverage
+
+This page provides an overview of the AdventureWorks dataset, highlighting its date range, transaction volume, and customer coverage. It supports data profiling and validation before conducting further sales and product performance analysis.
+
+### Key Metrics
+
+| Metric | Result |
+|---|---:|
+| Earliest Order Date | 29 Dec 2010 |
+| Latest Order Date | 28 Jan 2014 |
+| Total Sales Orders | 27,659 |
+| Sales Order Lines | 60,398 |
+| Units Sold | 60,398 |
+| Customer Records | 18,484 |
+| Purchasing Customers | 18,484 |
+| Customers With No Linked Purchase History | 0 |
+
+### Key Findings
+
+- The dataset covers approximately three years of internet sales transactions.
+- A total of 27,659 unique sales orders and 60,398 sales order lines were recorded.
+- All 18,484 customer records have linked purchase history.
+- The total number of units sold equals the number of sales order lines, indicating that each order line contains one unit.
+
+### Technical Implementation
+
+- Created a calculated table using DAX.
+- Used `UNION()` and `ROW()` to consolidate multiple metrics into a single table.
+- Applied `MIN()`, `MAX()`, `COUNTROWS()`, `DISTINCTCOUNT()`, and `SUM()` for data profiling.
+- Used `EXCEPT()` to identify customers without linked purchase history.
+- Implemented custom sorting and result formatting to improve readability.
+
+### Report Preview
+
+![Page 3 - Data Coverage](Data_Coverage.png)
+
 ## Data Modeling
 
 The relational data model connects fact and dimension tables to support interactive sales and product profitability analysis.
